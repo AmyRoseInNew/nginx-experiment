@@ -1,0 +1,20 @@
+[req]
+distinguished_name = req_distinguished_name
+req_extensions = v3_req
+x509_extensions = v3_req
+
+[req_distinguished_name]
+countryName = NZ
+stateOrProvinceName = Auckland
+localityName = Auckland
+organizationalUnitName = Dev
+commonName = www.amyrose.com
+
+[v3_req]
+keyUsage = critical, digitalSignature, keyEncipherment
+extendedKeyUsage = serverAuth
+subjectAltName = @alt_names
+
+[alt_names]
+DNS.1 = www.amyrose.com
+DNS.2 = amyrose.com

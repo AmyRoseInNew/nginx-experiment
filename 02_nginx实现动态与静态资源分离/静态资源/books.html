@@ -1,0 +1,65 @@
+html<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的粉蓝书橱 - 书籍管理系统</title>
+    <link rel="stylesheet" href="/css/books.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🌸 我的粉蓝书橱 🐳</h1>
+        <p>基于 json-server 的轻量级书籍管理系统</p>
+    </header>
+
+    <!-- 操作面板 -->
+    <div class="glass-panel">
+        <div class="section-title" id="formTitle">添加新书籍</div>
+        <form id="bookForm" class="book-form">
+            <input type="hidden" id="bookId">
+            
+            <div class="form-group">
+                <label for="title">书名</label>
+                <input type="text" id="title" required placeholder="例如：理想国">
+            </div>
+            
+            <div class="form-group">
+                <label for="author">作者</label>
+                <input type="text" id="author" required placeholder="例如：柏拉图">
+            </div>
+            
+            <div class="form-group">
+                <label for="type">类型</label>
+                <input type="text" id="type" placeholder="例如：政治哲学 / 伦理学">
+            </div>
+            
+            <div class="form-group">
+                <label for="country">国家/地区</label>
+                <input type="text" id="country" placeholder="例如：古希腊">
+            </div>
+            
+            <div class="form-group full-width">
+                <label for="summary">简介</label>
+                <textarea id="summary" placeholder="简要描述一下这本书的内容..."></textarea>
+            </div>
+            
+            <div class="btn-group">
+                <button type="button" id="cancelBtn" class="btn-secondary" style="display: none;">取消编辑</button>
+                <button type="submit" id="submitBtn" class="btn-primary">保存书籍</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- 展示面板 -->
+    <div class="glass-panel">
+        <div class="section-title">图书列表展示</div>
+        <div class="book-grid" id="bookGrid">
+            <!-- 数据通过 JavaScript 动态注入 -->
+        </div>
+    </div>
+</div>
+<script src="/js/books.js"></script>
+</body>
+</html>
